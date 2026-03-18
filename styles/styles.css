@@ -1,0 +1,170 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 0.5rem;
+}
+
+.hidden {
+    display: none;
+}
+
+.fixed-width {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    padding: 1rem 0;
+}
+
+header img {
+    width: 60px;
+    height: auto;
+    margin-right: 1rem;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-right: auto;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    background-color: white;
+    padding: 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+}
+
+article {
+    background-color: #eef3f8;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+.italics {
+    font-style: italic;
+    color: #666;
+}
+
+.wide-column {
+    width: calc(70% - 1rem);
+    margin-right: 1rem;
+}
+
+.narrow-column {
+    width: calc(30% - 1rem);
+}
+
+.light-background {
+    background-color: #eef3f8;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.labels p {
+    font-weight: bold;
+    margin-right: 1rem;
+}
+
+main.flex > section {
+    margin-bottom: 2rem;
+}
+
+main.flex > section .flex {
+    gap: 1rem;
+}
+
+section img {
+    width: 150px;
+    border-radius: 6px;
+}
+
+/* TIMESHEET FIXES */
+.timesheet-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.timesheet-content form .flex {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.timesheet-content label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.timesheet-content input {
+    padding: 0.4rem;
+    width: 100px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* BUTTON FIX — aligns under Friday */
+button {
+    background-color: white;
+    color: #003366;
+    padding: 0.5rem 1rem;
+    border: 2px solid #003366;
+    border-radius: 4px;
+    width: 120px;
+    align-self: flex-end;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: #cce0ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
